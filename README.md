@@ -27,6 +27,9 @@
 - 🏏 Hobbies: Playing Cricket and Listening to Music.
 
 ---
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ## 🛠️ My Skills & Technologies
 
