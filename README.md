@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="C:\photosforweb" width="180" alt="Ajay Chopade" />
+<img src="ajay.jpeg" width="400" alt="Ajay Chopade" />
 
 <h1>👋 Hi, I'm Ajay Chopade</h1>
 
