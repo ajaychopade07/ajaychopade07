@@ -122,23 +122,15 @@ Check out my repositories to explore my development projects and coding journey.
 
 <div align="center">
 
-<a href="https://github.com/ajaychopade07">
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-
+<a href="https://www.linkedin.com/in/ajay-chopade-3a9649302/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BwBT1T36JRS2SMHDB3VXAsA%3D%3D">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://www.linkedin.com/">
-
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-
+<a href="https://www.instagram.com/ajay_patil__07__/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
 </div>
-
----
-
-<div align="center">
 
 ### 💡 Code | Learn | Build | Repeat 🚀
 
