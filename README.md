@@ -1,14 +1,18 @@
- <div align="center">
+<div align="center">
 
-# 👋 Hi, I'm Ajay Chopade
+<img src="C:\photosforweb" width="180" alt="Ajay Chopade" />
 
-### 💻 Computer Science Student | Aspiring Software Engineer
+<h1>👋 Hi, I'm Ajay Chopade</h1>
+
+<h3>💻 Computer Science Student | Aspiring Software Engineer</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer+in+Progress;Python+Developer;Full+Stack+Development+Enthusiast;Building+Projects+and+Learning+Every+Day" />
 
 <img src="https://komarev.com/ghpvc/?username=ajaychopade07&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
 
 </div>
+
+---
 
 ---
 
@@ -68,18 +72,16 @@
 
 ---
 
-## 📊 GitHub Statistics
 
+
+---
+---
+## Strike Staticstics
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ajaychopade07&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajaychopade07&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=ajaychopade07&theme=tokyonight&hide_border=true" />
 
 </div>
-
----
----
 
 ## 📈 Contribution Activity Graph
 
